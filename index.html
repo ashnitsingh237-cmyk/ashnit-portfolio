@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ashnit Singh | Web Developer & CSE Student</title>
+<meta name="description" content="Portfolio of Ashnit Singh, a final-year B.Tech CSE student and aspiring software developer from Agra, building responsive web apps with HTML, CSS, JavaScript and Python.">
+<meta name="theme-color" content="#080808">
+<meta property="og:title" content="Ashnit Singh | Web Developer">
+<meta property="og:description" content="Final-year B.Tech CSE student building digital experienceS .">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="loader" id="loader" aria-hidden="true"><span>ASHNIT SINGH</span></div>
+<div class="glow g1" aria-hidden="true"></div><div class="glow g2" aria-hidden="true"></div>
+
+<header class="nav">
+  <a href="#home" class="logo" aria-label="Ashnit Singh home">ASHNIT SINGH</span></a>
+  <button class="burger" id="burger" aria-label="Toggle menu" aria-expanded="false"><i class="fa-solid fa-bars"></i></button>
+  <nav id="menu" aria-label="Main">
+    <a href="#about">About</a><a href="#Skills">Skills</a><a href="#projects">Projects</a>
+    <a href="#experience">Experience</a><a href="#Education">Education</a><a href="#Contact" class="pill">Contact</a>
+  </nav>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <div class="hero-text">
+    <p class="hello">Hi, I'm Ashnit Singh</p>
+    <h1><span class="line"><span>Building Digital</span></span><span class="line"><span>Experiences That</span></span><span class="line"><span class="accent">Matter.</span></span></h1>
+    <p class="sub">Final Year B.Tech CSE Student | Aspiring Software Developer | Web Developer</p>
+    <p class="roles">I am a <strong id="typed" aria-live="off"></strong><i class="caret"></i></p>
+    <p class="intro">I love turning ideas into working software. From responsive interfaces to Python tools, I learn fast by building real things.</p>
+    <div class="cta">
+      <a href="#projects" class="btn primary magnetic">Explore My Work <i class="fa-solid fa-arrow-down"></i></a>
+      <a href="resume.pdf" class="btn ghost magnetic" download="Resume.pdf"><i class="fa-solid fa-download"></i> Download Resume</a>
+    </div>
+    <div class="social">
+      <a href="https://github.com/YOUR-USERNAME" aria-label="GitHub" target="_blank" rel="noopener"><i class="fa-brands fa-github"></i></a>
+      <a href="https://www.linkedin.com/in/YOUR-PROFILE" aria-label="LinkedIn" target="_blank" rel="noopener"><i class="fa-brands fa-linkedin-in"></i></a>
+      <a href="mailto:ashnitsingh237@gmail.com" aria-label="Email"><i class="fa-solid fa-envelope"></i></a>
+    </div>
+  </div>
+  <div class="hero-photo">
+    <div class="ring"><img src="profile.jpeg" alt="Portrait of Ashnit Singh" width="720" height="960" fetchpriority="high"></div>
+    <div class="chip c1"><i class="fa-solid fa-code"></i> Web Dev Intern</div>
+    <div class="chip c2"><i class="fa-solid fa-graduation-cap"></i> B.Tech CSE '27</div>
+  </div>
+</section>
+
+<section id="about" class="sec">
+  <h2 class="reveal">About me</h2>
+  <div class="about-grid">
+    <p class="reveal big">I'm a Computer Science Engineering student who enjoys building practical solutions with web technologies.</p>
+    <div class="reveal">
+      <p>My foundation covers data structures, databases, OOP, operating systems and networks. I put it to work through hands-on projects, from a Spotify-style player and a Tic Tac Toe game to a Python resume generator.</p>
+      <p>This summer I interned as a web developer at RoboNox, shipping responsive pages and fixing UI issues. Right now I'm building NagrikAI, my final-year project. I'm a curious builder who learns quickly and wants to contribute to a strong team.</p>
+    </div>
+  </div>
+</section>
+
+<section id="Skills" class="sec">
+  <h2 class="reveal">Technical Skills</h2>
+
+  <div class="skill-grid">
+
+    <article class="card skill reveal">
+      <h3><i class="fa-solid fa-code"></i> Programming Languages</h3>
+      <ul>
+        <li>C</li>
+        <li>C++</li>
+        <li>Java</li>
+        <li>Python</li>
+      </ul>
+    </article>
+
+    <article class="card skill reveal">
+      <h3><i class="fa-solid fa-laptop-code"></i> Web Development</h3>
+      <ul>
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+        <li>Bootstrap</li>
+      </ul>
+    </article>
+
+    <article class="card skill reveal">
+      <h3><i class="fa-solid fa-database"></i> Database</h3>
+      <ul>
+        <li>MySQL</li>
+        <li>PostgreSQL</li>
+        <li>SQL</li>
+      </ul>
+    </article>
+
+    <article class="card skill reveal">
+      <h3><i class="fa-solid fa-screwdriver-wrench"></i> Tools & Technologies</h3>
+      <ul>
+        <li>Git</li>
+        <li>GitHub</li>
+        <li>VS Code</li>
+        <li>MS Excel</li>
+        <li>Power Point</li>
+        <li>MS Word</li>
+      </ul>
+    </article>
+
+  </div>
+</section>
+
+<section id="projects" class="sec">
+  <h2 class="reveal">Selected projects</h2>
+  <div class="proj-grid">
+    <article class="card proj">
+      <div class="shot" style="--h:92"><i class="fa-brands fa-spotify"></i></div>
+      <h3>Spotify Clone</h3>
+      <p>A responsive music streaming interface with navigation, sidebar, playlist sections and basic player controls.</p>
+      <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+      <div class="links">
+    <a class="lnk"
+       href="https://github.com/ashnitsingh237-cmyk/spotify-clone"
+       target="_blank"
+       rel="noopener">
+       GitHub
+    </a>
+
+    <a class="lnk"
+       href="https://spotify-clone-six-nu-62.vercel.app/"
+       target="_blank"
+       rel="noopener">
+       Live Demo
+    </a>
+</div>
+    </article>
+    <article class="card proj">
+      <div class="shot" style="--h:150"><i class="fa-solid fa-table-cells-large"></i></div>
+      <h3>Tic Tac Toe Game</h3>
+      <p>An interactive browser game with winner detection and a responsive, easy-to-use interface.</p>
+      <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+      <div class="links"><a class="lnk" href="#" data-pending>GitHub</a><a class="lnk" href="#" data-pending>Live demo</a></div>
+    </article>
+    <article class="card proj">
+      <div class="shot" style="--h:200"><i class="fa-solid fa-file-pdf"></i></div>
+      <h3>Resume Maker</h3>
+      <p>A Python application that generates professional, ATS-friendly PDF resumes from reusable templates.</p>
+      <ul class="tags"><li>Python</li><li>FPDF</li></ul>
+      <div class="links"><a class="lnk" href="#" data-pending>GitHub</a><a class="lnk" href="#" data-pending>Live demo</a></div>
+    </article>
+    <article class="card proj feature">
+      <div class="shot" style="--h:110"><i class="fa-solid fa-landmark"></i></div>
+      <h3>NagrikAI <small class="status">In development</small></h3>
+      <p>Final-year group project: an AI-based smart complaint management system. It covers complaint tracking, AI-assisted prioritization, categorization, recurring issue detection and resolution verification through REST APIs.</p>
+      <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Node.js</li><li>Express.js</li><li>MongoDB</li></ul>
+      <div class="links"><a class="lnk" href="#" data-pending>GitHub</a><a class="lnk" href="#" data-pending>Live demo</a></div>
+    </article>
+  </div>
+</section>
+
+<section id="experience" class="sec">
+  <h2 class="reveal">Experience</h2>
+  <ol class="timeline">
+    <li class="reveal">
+      <time datetime="2026-06">1 June 2026 – 1 July 2026</time>
+      <h3>Web Development Intern, RoboNox</h3>
+      <p>Built responsive websites with HTML, CSS, JavaScript and Bootstrap. Worked on layouts, navigation and styling, assisted with basic back-end tasks, and fixed UI issues to improve usability.</p>
+    </li>
+  </ol>
+</section>
+
+
+<!-- Education Section -->
+<section id="Education" class="sec">
+  <h2 class="reveal">My Education</h2>
+
+  <div class="education-container">
+
+    <div class="card education-card reveal">
+      <span class="edu-year">2023 - 2027</span>
+      <h3>Bachelor of Technology (B.Tech)</h3>
+      <h4>Computer Science & Engineering</h4>
+      <p>Raja Balwant Singh Engineering Technical Campus Bichpuri, Agra</p>
+      <p>Currently Pursuing</p>
+    </div>
+
+    <div class="card education-card reveal">
+      <span class="edu-year">2022 - 2023</span>
+      <h3>Intermediate (Class 12th)</h3>
+      <h4>Science straem</h4>
+      <p>Pooja Public School Gopalpura Mod Bhadrauli Bah,Agra</p>
+      <p>Board: CBSE </p>
+      <p>Percentage:75% </p>
+    </div>
+
+    <div class="card education-card reveal">
+      <span class="edu-year">2020 - 2021</span>
+      <h3>High School (Class 10th)</h3>
+      <p>Pooja Public School Gopalpura Mod Bhadrauli Bah,Agra</p>
+      <p>Board: CBSE </p>
+      <p>Percentage:90%</p>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- Contact Section -->
+<section id="Contact" class="sec">
+  <h2 class="reveal">Get In Touch</h2>
+  <p class="contact-subtitle reveal">
+    Have an opportunity or project in mind? Let's connect!
+  </p>
+
+  <div class="contact-container">
+
+    <div class="contact-info card reveal">
+      <h3>Contact Information</h3>
+
+      <p>
+        <i class="fa-solid fa-envelope"></i>
+        <a href="ashnitsingh237@gmail.com">
+          ashnitsingh237@gmail.com
+        </a>
+      </p>
+
+      <p>
+        <i class="fa-solid fa-phone"></i>
+        <a href="tel:+917060026053">
+          +91 7060026053
+        </a>
+      </p>
+
+      <p>
+        <i class="fa-solid fa-location-dot"></i>
+        Agra, Uttar Pradesh, India
+      </p>
+
+      <div class="social-links">
+        <a href="https://github.com/ashnitsingh237-cmyk/spotify-clone"
+           target="_blank" rel="noopener">
+          <i class="fa-brands fa-github"></i>
+        </a>
+
+        <a href="https://www.linkedin.com/in/ashnit-singh-8ab780294?utm_source=share_via&utm_content=profile&utm_medium=member_android"
+           target="_blank" rel="noopener">
+          <i class="fa-brands fa-linkedin"></i>
+        </a>
+      </div>
+    </div>
+
+    <form class="contact-form card reveal"
+          action="https://formsubmit.co/YOUR-EMAIL@gmail.com"
+          method="POST">
+
+      <input type="hidden" name="_subject"
+             value="New Portfolio Contact Message">
+
+      <input type="text" name="name"
+             placeholder="Your Name" required>
+
+      <input type="email" name="email"
+             placeholder="Your Email" required>
+
+      <textarea name="message"
+                placeholder="Your Message"
+                rows="5" required></textarea>
+
+      <button type="submit" class="btn primary">
+        Send Message <i class="fa-solid fa-paper-plane"></i>
+      </button>
+
+    </form>
+
+  </div>
+</section>
+
+</main>
+
+<footer><p>&copy; <span id="year"></span> Ashnit Singh. Designed and built by hand.</p></footer>
+<div class="toast" id="toast" role="status"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
