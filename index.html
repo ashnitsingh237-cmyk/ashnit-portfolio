@@ -236,7 +236,7 @@
 <!-- Contact Section -->
 <section id="Contact" class="sec">
   <h2 class="reveal">Get In Touch</h2>
-  <p class="contact-subtitle reveal">
+  </p> class="contact-subtitle reveal">
     Have an opportunity or project in mind? Let's connect!
   </p>
 
@@ -247,7 +247,7 @@
 
       <p>
         <i class="fa-solid fa-envelope"></i>
-        <a href="ashnitsingh237@gmail.com">
+        <a href="mailto:ashnitsingh237@gmail.com"></a>
           ashnitsingh237@gmail.com
         </a>
       </p>
@@ -277,28 +277,33 @@
       </div>
     </div>
 
-    <form class="contact-form card reveal"
-          action="https://formsubmit.co/YOUR-EMAIL@gmail.com"
-          method="POST">
+    
+<form class="contact-form card reveal"
+      action="https://formsubmit.co/ashnitsingh237@gmail.com"
+      method="POST">
 
-      <input type="hidden" name="_subject"
-             value="New Portfolio Contact Message">
+  <input type="hidden" name="_subject"
+         value="New Portfolio Contact Message">
 
-      <input type="text" name="name"
-             placeholder="Your Name" required>
+  <input type="hidden" name="_captcha" value="false">
 
-      <input type="email" name="email"
-             placeholder="Your Email" required>
+  <input type="hidden" name="_template" value="table">
 
-      <textarea name="message"
-                placeholder="Your Message"
-                rows="5" required></textarea>
+  <input type="text" name="name"
+         placeholder="Your Name" required>
 
-      <button type="submit" class="btn primary">
-        Send Message <i class="fa-solid fa-paper-plane"></i>
-      </button>
+  <input type="email" name="email"
+         placeholder="Your Email" required>
 
-    </form>
+  <textarea name="message"
+            placeholder="Your Message"
+            rows="5" required></textarea>
+
+  <button type="submit" class="btn primary">
+    Send Message <i class="fa-solid fa-paper-plane"></i>
+  </button>
+
+</form>
 
   </div>
 </section>
